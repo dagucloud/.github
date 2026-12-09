@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://dagu.sh">
-    <img src="https://raw.githubusercontent.com/dagucloud/dagu/main/assets/images/hero-logo.png" alt="Dagu: built for teams whose main work is not orchestration">
+    <img src="https://raw.githubusercontent.com/dagucloud/dagu/main/assets/images/mascot.png" width="240" alt="Dagu mascot: a pixel-art hamster flying a rocket">
   </a>
 </p>
 
