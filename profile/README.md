@@ -14,7 +14,7 @@
   <a href="https://dagu.sh">Website</a> ·
   <a href="https://docs.dagu.sh">Docs</a> ·
   <a href="https://dagu-demo-f5e33d0e.dagu.sh">Live demo</a> <code>demouser / demouser</code> ·
-  <a href="https://discord.gg/gpahPUjGRk">Discord</a> ·
+  <a href="https://github.com/dagucloud/dagu/discussions">Discussions</a> ·
   <a href="https://x.com/dagucockpit">X</a>
 </p>
 
@@ -58,7 +58,7 @@ npm, Scoop, Docker, and Helm are covered in the [installation guide](https://doc
 
 ### Community
 
-- Questions: [Discord](https://discord.gg/gpahPUjGRk)
+- Questions and ideas: [Discussions](https://github.com/dagucloud/dagu/discussions)
 - Bugs and feature requests: [Issues](https://github.com/dagucloud/dagu/issues)
 - Security reports: [private advisory](https://github.com/dagucloud/dagu/security)
 - Updates: [X](https://x.com/dagucockpit)
