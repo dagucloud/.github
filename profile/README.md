@@ -15,7 +15,7 @@
   <a href="https://docs.dagu.sh">Docs</a> ·
   <a href="https://dagu-demo-f5e33d0e.dagu.sh">Live demo</a> <code>demouser / demouser</code> ·
   <a href="https://github.com/dagucloud/dagu/discussions">Discussions</a> ·
-  <a href="https://x.com/dagucockpit">X</a>
+  <a href="https://x.com/dagu_sh">X</a>
 </p>
 
 Dagu is a local-first workflow engine for operations and internal automation. Workflows are declarative YAML DAGs that run existing shell commands, Docker containers, Kubernetes Jobs, and remote commands over SSH. It ships as one binary with a built-in Web UI and needs no external database or message broker.
@@ -61,4 +61,4 @@ npm, Scoop, Docker, and Helm are covered in the [installation guide](https://doc
 - Questions and ideas: [Discussions](https://github.com/dagucloud/dagu/discussions)
 - Bugs and feature requests: [Issues](https://github.com/dagucloud/dagu/issues)
 - Security reports: [private advisory](https://github.com/dagucloud/dagu/security)
-- Updates: [X](https://x.com/dagucockpit)
+- Updates: [X](https://x.com/dagu_sh)
